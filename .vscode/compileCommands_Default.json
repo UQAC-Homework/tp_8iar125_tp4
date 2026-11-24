@@ -1,0 +1,338 @@
+[
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/AI/CombatAIController.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/AI/CombatEnemy.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/AI/CombatEnemySpawner.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/AI/CombatStateTreeUtility.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/AI/EnvQueryContext_Danger.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/AI/EnvQueryContext_Player.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Animation/AnimNotify_CheckChargedAttack.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Animation/AnimNotify_CheckCombo.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Animation/AnimNotify_DoAttackTrace.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/CombatCharacter.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/CombatGameMode.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/CombatPlayerController.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Gameplay/CombatActivationVolume.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Gameplay/CombatCheckpointVolume.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Gameplay/CombatDamageableBox.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Gameplay/CombatDummy.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Gameplay/CombatLavaFloor.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Interfaces/CombatActivatable.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Interfaces/CombatAttacker.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/Interfaces/CombatDamageable.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Combat/UI/CombatLifeBar.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Platforming/Animation/AnimNotify_EndDash.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Platforming/PlatformingCharacter.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Platforming/PlatformingGameMode.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_Platforming/PlatformingPlayerController.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/AI/SideScrollingAIController.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/AI/SideScrollingNPC.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/AI/SideScrollingStateTreeUtility.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/Gameplay/SideScrollingJumpPad.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/Gameplay/SideScrollingMovingPlatform.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/Gameplay/SideScrollingPickup.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/Gameplay/SideScrollingSoftPlatform.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/Interfaces/SideScrollingInteractable.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/SideScrollingCameraManager.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/SideScrollingCharacter.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/SideScrollingGameMode.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/SideScrollingPlayerController.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/Variant_SideScrolling/UI/SideScrollingUI.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/tp_8iar125_tp4.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/tp_8iar125_tp4Character.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/tp_8iar125_tp4GameMode.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	},
+	{
+		"file": "/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/Source/tp_8iar125_tp4/tp_8iar125_tp4PlayerController.cpp",
+		"arguments": [
+			"/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/run/media/system/Data/dev/UnrealEngine/tp_8iar125_tp4/tp_8iar125_tp4/.vscode/compileCommands_Default/tp_8iar125_tp4.0.rsp"
+		],
+		"directory": "/run/media/system/Data/Apps/Unreal Engine/Linux_Unreal_Engine_5.8.2/Engine/Source"
+	}
+]
