@@ -25,8 +25,6 @@ public class tp_8iar125_tp4 : ModuleRules
 
 		PublicIncludePaths.AddRange(new string[] {
 			"tp_8iar125_tp4",
-			"tp_8iar125_tp4/Variant_Platforming",
-			"tp_8iar125_tp4/Variant_Platforming/Animation",
 			"tp_8iar125_tp4/Variant_SideScrolling",
 			"tp_8iar125_tp4/Variant_SideScrolling/AI",
 			"tp_8iar125_tp4/Variant_SideScrolling/Gameplay",
