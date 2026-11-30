@@ -4,11 +4,11 @@
 
 class FCharacterStateBase
 {
-	TSoftObjectPtr<AAIController> Owner;
+	TWeakObjectPtr<AAIController> Owner;
 
 protected:
 	/// Gets the owner of this state
-	TSoftObjectPtr<AAIController> GetOwner() const;
+	TWeakObjectPtr<AAIController> GetOwner() const;
 
 public:
 	FCharacterStateBase();
