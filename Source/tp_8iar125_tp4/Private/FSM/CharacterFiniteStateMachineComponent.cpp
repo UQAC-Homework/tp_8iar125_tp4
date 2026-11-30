@@ -1,7 +1,7 @@
 #include "Public/FSM/CharacterFiniteStateMachineComponent.h"
 
 #include "AIController.h"
-#include "Public/FSM/States/HappyCharacterState.h"
+//#include "Public/FSM/States/HappyCharacterState.h"
 
 void UCharacterFiniteStateMachineComponent::SetState(CharacterState* State)
 {
@@ -33,7 +33,7 @@ void UCharacterFiniteStateMachineComponent::StartLogic()
 	if (bHasStarted)
 		return;
 
-	SetState(new HappyCharacterState());
+	// TODO: SetState(new HappyCharacterState());
 	bHasStarted = true;
 }
 
