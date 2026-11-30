@@ -1,6 +1,7 @@
 #include "Public/FSM/CharacterFiniteStateMachineComponent.h"
 
 #include "AIController.h"
+#include "tp_8iar125_tp4.h"
 //#include "Public/FSM/States/HappyCharacterState.h"
 
 void UCharacterFiniteStateMachineComponent::SetState(CharacterState* State)
@@ -33,11 +34,13 @@ void UCharacterFiniteStateMachineComponent::StartLogic()
 	if (bHasStarted)
 		return;
 
-	// TODO: SetState(new HappyCharacterState());
+	// TODO:
+	//auto State = new HappyCharacterState();
+	//SetState(State);
 	bHasStarted = true;
 }
 
-void UCharacterFiniteStateMachineComponent::TickComponent(float DeltaTime, enum ELevelTick TickType,
+void UCharacterFiniteStateMachineComponent::TickComponent(const float DeltaTime, const ELevelTick TickType,
                                                           FActorComponentTickFunction* ThisTickFunction)
 {
 	Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
@@ -47,7 +50,7 @@ void UCharacterFiniteStateMachineComponent::TickComponent(float DeltaTime, enum 
 
 	if (CurrentState == nullptr)
 	{
-		UE_LOG(LogTemp, Error, TEXT("State is null."));
+		UE_LOG(LogFSM, Error, TEXT("State is null."));
 		return;
 	}
 
