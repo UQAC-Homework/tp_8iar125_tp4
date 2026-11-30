@@ -1,6 +1,7 @@
 #include "Public/FSM/CharacterFiniteStateMachineComponent.h"
 
-#include "tp_8iar125_tp4Character.h"
+#include "AIController.h"
+#include "Public/FSM/States/HappyCharacterState.h"
 
 void UCharacterFiniteStateMachineComponent::SetState(CharacterState* State)
 {
@@ -10,24 +11,39 @@ void UCharacterFiniteStateMachineComponent::SetState(CharacterState* State)
 	CurrentState = State;
 
 	if (CurrentState != nullptr)
-		CurrentState->Enter(GetOwner<ACharacter>());
+	{
+		const auto Owner = GetAIOwner();
+		check(Owner);
+
+		CurrentState->Enter(Owner);
+	}
 }
 
 UCharacterFiniteStateMachineComponent::UCharacterFiniteStateMachineComponent()
 {
 	PrimaryComponentTick.bCanEverTick = true;
 	CurrentState = nullptr;
+	bHasStarted = false;
 }
 
 void UCharacterFiniteStateMachineComponent::StartLogic()
 {
 	Super::StartLogic();
+
+	if (bHasStarted)
+		return;
+
+	SetState(new HappyCharacterState());
+	bHasStarted = true;
 }
 
-void UCharacterFiniteStateMachineComponent::TickComponent(const float DeltaTime, const ELevelTick TickType,
+void UCharacterFiniteStateMachineComponent::TickComponent(float DeltaTime, enum ELevelTick TickType,
                                                           FActorComponentTickFunction* ThisTickFunction)
 {
 	Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
+
+	if (!bHasStarted)
+		return;
 
 	if (CurrentState == nullptr)
 	{

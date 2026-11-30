@@ -9,3 +9,10 @@ ATestAIController::ATestAIController()
 	BrainComponent = CreateDefaultSubobject<UCharacterFiniteStateMachineComponent>(TEXT("FSM"));
 }
 
+void ATestAIController::OnPossess(APawn* InPawn)
+{
+	Super::OnPossess(InPawn);
+	
+	BrainComponent->StartLogic();
+}
+

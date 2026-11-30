@@ -11,4 +11,6 @@ class TP_8IAR125_TP4_API ATestAIController : public AAIController
 
 public:
 	ATestAIController();
+	
+	virtual void OnPossess(APawn* InPawn) override;
 };
