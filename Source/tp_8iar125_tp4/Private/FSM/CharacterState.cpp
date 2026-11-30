@@ -16,7 +16,7 @@ void FCharacterStateBase::Enter(AAIController* Controller)
 	Owner = Controller;
 }
 
-FCharacterStateBase* FCharacterStateBase::Update(float DeltaTime)
+FCharacterStateBase* FCharacterStateBase::Update(const float DeltaTime)
 {
 	return this;
 }
