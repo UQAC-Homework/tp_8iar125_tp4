@@ -4,7 +4,7 @@
 #include "tp_8iar125_tp4.h"
 //#include "Public/FSM/States/HappyCharacterState.h"
 
-void UCharacterFiniteStateMachineComponent::SetState(CharacterStateBase* State)
+void UCharacterFiniteStateMachineComponent::SetState(FCharacterStateBase* State)
 {
 	if (CurrentState != nullptr)
 		CurrentState->Exit();
