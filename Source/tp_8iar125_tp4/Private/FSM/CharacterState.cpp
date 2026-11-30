@@ -1,5 +1,10 @@
 #include "Public/FSM/CharacterState.h"
 
+TSoftObjectPtr<AAIController> CharacterState::GetOwner() const
+{
+	return Owner;
+}
+
 CharacterState::CharacterState()
 {
 	Owner = nullptr;

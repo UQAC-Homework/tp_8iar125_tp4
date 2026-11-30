@@ -11,15 +11,17 @@ class TP_8IAR125_TP4_API UCharacterFiniteStateMachineComponent : public UBrainCo
 	GENERATED_BODY()
 
 	CharacterState* CurrentState;
-	
+
+	/// Defines if this component has started its logic or not
 	bool bHasStarted;
 
+	/// Sets the current state to the given state
 	void SetState(CharacterState* State);
 
 public:
 	UCharacterFiniteStateMachineComponent();
 
 	virtual void StartLogic() override;
-	virtual void TickComponent(float DeltaTime, enum ELevelTick TickType,
+	virtual void TickComponent(float DeltaTime, ELevelTick TickType,
 	                           FActorComponentTickFunction* ThisTickFunction) override;
 };
