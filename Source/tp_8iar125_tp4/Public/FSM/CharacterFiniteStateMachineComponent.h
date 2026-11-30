@@ -10,13 +10,13 @@ class TP_8IAR125_TP4_API UCharacterFiniteStateMachineComponent : public UBrainCo
 {
 	GENERATED_BODY()
 
-	CharacterState* CurrentState;
+	CharacterStateBase* CurrentState;
 
 	/// Defines if this component has started its logic or not
 	bool bHasStarted;
 
 	/// Sets the current state to the given state
-	void SetState(CharacterState* State);
+	void SetState(CharacterStateBase* State);
 
 public:
 	UCharacterFiniteStateMachineComponent();

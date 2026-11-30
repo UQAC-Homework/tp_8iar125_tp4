@@ -1,26 +1,26 @@
 #include "Public/FSM/CharacterState.h"
 
-TSoftObjectPtr<AAIController> CharacterState::GetOwner() const
+TSoftObjectPtr<AAIController> CharacterStateBase::GetOwner() const
 {
 	return Owner;
 }
 
-CharacterState::CharacterState()
+CharacterStateBase::CharacterStateBase()
 {
 	Owner = nullptr;
 }
 
-void CharacterState::Enter(AAIController* Controller)
+void CharacterStateBase::Enter(AAIController* Controller)
 {
 	//ensure(Owner, "State must be disowned before being owned.");
 	Owner = Controller;
 }
 
-CharacterState* CharacterState::Update(float DeltaTime)
+CharacterStateBase* CharacterStateBase::Update(float DeltaTime)
 {
 	return this;
 }
 
-void CharacterState::Exit()
+void CharacterStateBase::Exit()
 {
 }

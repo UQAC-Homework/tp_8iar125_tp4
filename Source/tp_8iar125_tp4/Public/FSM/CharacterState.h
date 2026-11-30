@@ -3,7 +3,7 @@
 #include "AIController.h"
 
 // ReSharper disable once CppUE4CodingStandardNamingViolationWarning
-class CharacterState
+class CharacterStateBase
 {
 	TSoftObjectPtr<AAIController> Owner;
 
@@ -12,14 +12,14 @@ protected:
 	TSoftObjectPtr<AAIController> GetOwner() const;
 
 public:
-	CharacterState();
-	virtual ~CharacterState() = default;
+	CharacterStateBase();
+	virtual ~CharacterStateBase() = default;
 
 	/// Called when a machine enters this state
 	virtual void Enter(AAIController* Controller);
 
 	/// Called when a machine updates this state
-	virtual CharacterState* Update(float DeltaTime);
+	virtual CharacterStateBase* Update(float DeltaTime);
 
 	/// Called when a machine exits this state
 	virtual void Exit();
