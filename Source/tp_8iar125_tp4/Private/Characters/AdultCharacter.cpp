@@ -8,17 +8,17 @@ AAdultCharacter::AAdultCharacter()
 	PrimaryActorTick.bCanEverTick = true;
 }
 
-bool AAdultCharacter::IsChildClose() const
+double AAdultCharacter::GetDistanceFromChild() const
 {
 	if (!TargetChild)
-		return false;
+		return 0;
 
 	const auto Distance = FVector::Distance(
 		GetActorLocation(),
 		TargetChild->GetActorLocation()
 	);
 
-	return Distance < 2000;
+	return Distance;
 }
 
 FVector AAdultCharacter::GetGoalLocation() const

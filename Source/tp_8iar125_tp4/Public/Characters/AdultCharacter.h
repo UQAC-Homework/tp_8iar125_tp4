@@ -19,8 +19,8 @@ class TP_8IAR125_TP4_API AAdultCharacter : public ACharacter
 public:
 	AAdultCharacter();
 
-	/// Checks if the target child is close or not
-	bool IsChildClose() const;
+	/// Gets the distance of this adult from the target child
+	double GetDistanceFromChild() const;
 
 	/// Gets the location of the current goal
 	FVector GetGoalLocation() const;
