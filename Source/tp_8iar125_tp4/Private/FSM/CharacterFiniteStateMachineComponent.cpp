@@ -2,7 +2,7 @@
 
 #include "AIController.h"
 #include "tp_8iar125_tp4.h"
-//#include "Public/FSM/States/HappyCharacterState.h"
+#include "FSM/States/CallChildState.h"
 
 void UCharacterFiniteStateMachineComponent::SetState(FCharacterStateBase* State)
 {
@@ -35,8 +35,8 @@ void UCharacterFiniteStateMachineComponent::StartLogic()
 		return;
 
 	// TODO:
-	//auto State = new HappyCharacterState();
-	//SetState(State);
+	auto State = new FCallChildState();
+	SetState(State);
 	bHasStarted = true;
 }
 
