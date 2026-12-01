@@ -1,6 +1,6 @@
 #include "Public/FSM/CharacterState.h"
 
-TWeakObjectPtr<AAIController> FCharacterStateBase::GetOwner() const
+AAIController* FCharacterStateBase::GetOwner() const
 {
 	return Owner;
 }
