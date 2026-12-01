@@ -8,6 +8,24 @@ AAdultCharacter::AAdultCharacter()
 	PrimaryActorTick.bCanEverTick = true;
 }
 
+bool AAdultCharacter::IsChildClose() const
+{
+	if (!TargetChild)
+		return false;
+
+	const auto Distance = FVector::Distance(
+		GetActorLocation(),
+		TargetChild->GetActorLocation()
+	);
+
+	return Distance < 2000;
+}
+
+FVector AAdultCharacter::GetGoalLocation() const
+{
+	return Goal->GetActorLocation();
+}
+
 void AAdultCharacter::Call()
 {
 	GEngine->AddOnScreenDebugMessage(-1, 200, FColor::Black, TEXT("CALL"));
