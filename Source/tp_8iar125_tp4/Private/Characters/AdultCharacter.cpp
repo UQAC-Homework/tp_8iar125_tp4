@@ -28,8 +28,6 @@ FVector AAdultCharacter::GetGoalLocation() const
 
 void AAdultCharacter::Call()
 {
-	GEngine->AddOnScreenDebugMessage(-1, 200, FColor::Black, TEXT("CALL"));
-
 	const auto World = GetWorld();
 	check(World);
 
