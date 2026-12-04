@@ -20,11 +20,14 @@ public:
 	AAdultCharacter();
 
 	/// Gets the distance of this adult from the target child
+	UFUNCTION(BlueprintPure)
 	double GetDistanceFromChild() const;
 
 	/// Gets the location of the current goal
+	UFUNCTION(BlueprintPure)
 	FVector GetGoalLocation() const;
 
 	/// Calls for nearby children
+	UFUNCTION(BlueprintCallable)
 	void Call();
 };
