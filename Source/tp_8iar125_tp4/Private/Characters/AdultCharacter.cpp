@@ -1,7 +1,6 @@
 #include "Characters/AdultCharacter.h"
 
 #include "Characters/ChildCharacter.h"
-#include "Kismet/GameplayStatics.h"
 
 AAdultCharacter::AAdultCharacter()
 {
@@ -31,21 +30,8 @@ void AAdultCharacter::Call()
 	const auto World = GetWorld();
 	check(World);
 
-	TArray<AActor*> FoundActors;
-
-	UGameplayStatics::GetAllActorsOfClass(
-		World,
-		AChildCharacter::StaticClass(),
-		FoundActors
-	);
-
-	for (AActor* Actor : FoundActors)
-	{
-		const auto Child = Cast<AChildCharacter>(Actor);
-
-		if (!Child)
-			continue;
-
-		Child->WalkTowards(GetActorLocation());
-	}
+	if (!TargetChild)
+		return;
+	
+	TargetChild->WalkTowards(GetActorLocation());
 }
