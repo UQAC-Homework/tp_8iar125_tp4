@@ -3,6 +3,7 @@
 #include "AIController.h"
 #include "tp_8iar125_tp4.h"
 #include "FSM/States/CallChildState.h"
+#include "FSM/States/WalkToGoalState.h"
 
 void UCharacterFiniteStateMachineComponent::SetState(FCharacterStateBase* State)
 {
